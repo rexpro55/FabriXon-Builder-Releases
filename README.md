@@ -23,6 +23,9 @@
 4. Configure your app details and start the build.
 5. Test the generated APK before distributing it.
 
+### Google Play Protect
+Android may display a security warning when installing APKs distributed outside Google Play. A warning does not establish that an APK is safe or malicious. Download only from this official repository, review any warnings and keep Play Protect enabled. If installation is blocked or the app is flagged as harmful, stop and report the issue.
+
 ### Release status
 The first public release is in preparation. No APK is announced as available yet. Version-specific features, compatibility and known issues will be documented in the release notes.
 
@@ -43,6 +46,9 @@ The first public release is in preparation. No APK is announced as available yet
 4. Uygulama bilgilerini düzenleyin ve derlemeyi başlatın.
 5. Oluşturulan APK'yı dağıtmadan önce test edin.
 
+### Google Play Protect uyarısı
+Google Play dışından dağıtılan APK dosyalarını kurarken Android güvenlik uyarısı gösterebilir. Bu uyarı tek başına APK'nın güvenli veya zararlı olduğunu kanıtlamaz. Yalnızca bu resmî depodan indirin, uyarıları inceleyin ve Play Protect'i açık tutun. Kurulum engellenirse veya uygulama zararlı olarak işaretlenirse kurulumu durdurun ve sorunu bildirin.
+
 ### Yayın durumu
 İlk herkese açık sürüm hazırlık aşamasındadır. Henüz indirilebilir bir APK duyurulmamıştır. Sürüme özel özellikler, uyumluluk ve bilinen sorunlar sürüm notlarında belirtilecektir.
 
@@ -53,3 +59,11 @@ The first public release is in preparation. No APK is announced as available yet
 This repository is intended for public releases and documentation, not application source code.
 
 Bu depo, uygulamanın kaynak kodu için değil, herkese açık sürümler ve belgeler için ayrılmıştır.
+
+## Credits / Katkılar
+
+Developed by **.FabriXon (rexpro55)** with assistance from **ChatGPT by OpenAI**.
+
+**.FabriXon (rexpro55)** tarafından ChatGPT desteğiyle geliştirilmiştir.
+
+Independent project; not an official OpenAI product or endorsement. / Bağımsız bir projedir; resmî OpenAI ürünü değildir ve OpenAI onayı anlamına gelmez.
